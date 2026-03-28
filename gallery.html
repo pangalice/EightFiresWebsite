@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery - Eight Fires</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <a href="/" class="site-title">Eight Fires</a>
+        <nav class="header-nav">
+          <a href="/" class="nav-link">Creative Camp</a>
+          <a href="/gallery.html" class="nav-link active">Gallery</a>
+          <a href="/about.html" class="nav-link">About</a>
+        </nav>
+      </div>
+      <div class="header-right">
+        <a href="https://www.instagram.com/eight.fires/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <circle cx="12" cy="12" r="5"/>
+            <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
+        <button class="mobile-menu-btn" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav">
+      <a href="/" class="nav-link">Creative Camp</a>
+      <a href="/gallery.html" class="nav-link">Gallery</a>
+      <a href="/about.html" class="nav-link">About</a>
+      <a href="https://www.instagram.com/eight.fires/" target="_blank" rel="noopener" class="nav-link">Instagram</a>
+    </div>
+  </header>
+
+  <!-- Gallery Page Content -->
+  <section class="page-hero">
+    <h1>Gallery</h1>
+  </section>
+
+  <section class="gallery-grid-section">
+    <div class="gallery-grid">
+      <div class="gallery-grid-item" data-caption="Fall foliage in Grand Teton National Park">
+        <img src="images/gallery/melanicreativecampflip-1.jpg" alt="Fall foliage in Grand Teton National Park">
+      </div>
+      <div class="gallery-grid-item" data-caption="Creative camp participant outdoors">
+        <img src="images/gallery/creativecamp2.jpg" alt="Creative camp participant outdoors">
+      </div>
+      <div class="gallery-grid-item" data-caption="Camp cooking - fresh bagels on the fire">
+        <img src="images/gallery/pitfire.jpg" alt="Camp cooking - fresh bagels on the fire">
+      </div>
+      <div class="gallery-grid-item" data-caption="Art and nature at Creative Camp">
+        <img src="images/gallery/creativecamp-4.jpg" alt="Art and nature at Creative Camp">
+      </div>
+      <div class="gallery-grid-item" data-caption="Artists gathering by Jackson Lake">
+        <img src="images/gallery/creativecamp-9.jpg" alt="Artists gathering by Jackson Lake">
+      </div>
+      <div class="gallery-grid-item" data-caption="Creative exploration in the park">
+        <img src="images/gallery/creativecamp-2.jpg" alt="Creative exploration in the park">
+      </div>
+      <div class="gallery-grid-item" data-caption="Making art in the wilderness">
+        <img src="images/gallery/creativecamp.jpg" alt="Making art in the wilderness">
+      </div>
+      <div class="gallery-grid-item" data-caption="Workshop under the open sky">
+        <img src="images/gallery/creativecamp-7.jpg" alt="Workshop under the open sky">
+      </div>
+      <div class="gallery-grid-item" data-caption="Community and creativity at camp">
+        <img src="images/gallery/creativecamp-3.jpg" alt="Community and creativity at camp">
+      </div>
+      <div class="gallery-grid-item" data-caption="Campfire at sunset">
+        <img src="images/gallery/creativecamp-1.jpg" alt="Campfire at sunset">
+      </div>
+      <div class="gallery-grid-item placeholder-img"><span>Image 11</span></div>
+      <div class="gallery-grid-item placeholder-img"><span>Image 12</span></div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+    <button class="lightbox-prev" aria-label="Previous">&#8592;</button>
+    <button class="lightbox-next" aria-label="Next">&#8594;</button>
+    <div class="lightbox-content">
+      <img class="lightbox-img" id="lightbox-img" src="" alt="">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

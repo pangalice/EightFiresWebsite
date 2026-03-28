@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eight Fires</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <a href="/" class="site-title">Eight Fires</a>
+        <nav class="header-nav">
+          <a href="/" class="nav-link active">Creative Camp</a>
+          <a href="/gallery.html" class="nav-link">Gallery</a>
+          <a href="/about.html" class="nav-link">About</a>
+        </nav>
+      </div>
+      <div class="header-right">
+        <a href="https://www.instagram.com/eight.fires/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <circle cx="12" cy="12" r="5"/>
+            <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
+        <button class="mobile-menu-btn" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile nav overlay -->
+    <div class="mobile-nav">
+      <a href="/" class="nav-link">Creative Camp</a>
+      <a href="/gallery.html" class="nav-link">Gallery</a>
+      <a href="/about.html" class="nav-link">About</a>
+      <a href="https://www.instagram.com/eight.fires/" target="_blank" rel="noopener" class="nav-link">Instagram</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="images/hero.jpg" alt="Grand Teton National Park landscape with mountains, fall foliage, and open meadow">
+  </section>
+
+  <!-- Creative Camp Content Section -->
+  <section id="creative-camp" class="content-section">
+    <div class="content-inner">
+      <h2>Creative Camp</h2>
+      <p class="subtitle">A five-day retreat for artists to explore artmaking, build community, and connect with nature while camping in Grand Teton National Park</p>
+
+      <!-- Accordion -->
+      <div class="accordion">
+        <div class="accordion-item">
+          <button class="accordion-header" aria-expanded="false">
+            <span class="accordion-title">Who</span>
+            <svg class="accordion-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="accordion-body">
+            <p>Artists, creatives, and makers of all kinds are invited to apply. You don't need to be a capital-A artist to join. If you sketch, knit, cook, write, or bring anything into existence, you're an artist and you're welcome here!</p>
+            <p>Expect to meet eight artists who specialize in a diversity of art forms. You'll share your unique perspective, learn new artmaking skills, and collaborate with your creative community.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header" aria-expanded="false">
+            <span class="accordion-title">When</span>
+            <svg class="accordion-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="accordion-body">
+            <p>Creative Camp runs from May 31 to June 4. (Participants may choose to stay longer after Creative Camp concludes to kayak, hike, or spend time in the park.)</p>
+            <p>A typical day includes a short hike by beautiful Jackson Lake, one to two art workshops, free time to explore, and a campfire at sunset. Art workshops are chosen by participating artists and could range from plein air painting to pit firing to block printing to natural dyeing!</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header" aria-expanded="false">
+            <span class="accordion-title">Where</span>
+            <svg class="accordion-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="accordion-body">
+            <p>You'll camp at Colter Bay Campground, nestled in a lodgepole pine forest by Jackson Lake. The group campsite has potable water, flush toilets, and food-storage lockers. Nearby Colter Bay Village has a visitor center, restaurant, general store, gas station, showers, laundry services.</p>
+            <p>A suggested gear list will be sent to accepted artists, and Teton Mountaineering is generously sponsoring camping gear rentals. You do not need previous camping experience to apply.</p>
+            <p>The suggested price for Creative Camp is $880. Sliding scale scholarships, including full scholarships, are available. Art supplies, campground fees, park permits, and some group meals are included with your registration. Transportation is not included, but carpools may be possible.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Apply Button -->
+      <div class="cta-wrapper">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfhx6jQmGcXDo-FCqF0o5nU31llNp4SxN45uzoxJFYpXAbmEw/viewform?usp=header" target="_blank" rel="noopener" class="btn-apply">Apply</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Image Gallery Carousel -->
+  <section class="gallery-section">
+    <div class="gallery-reel-wrapper">
+      <div class="gallery-reel">
+        <div class="gallery-reel-item"><img src="images/gallery/melanicreativecampflip-1.jpg" alt="Person reaching toward golden aspen leaves against blue sky"></div>
+        <div class="gallery-reel-item"><img src="images/gallery/creativecamp2.jpg" alt="Creative camp participant outdoors in fall scenery"></div>
+        <div class="gallery-reel-item"><img src="images/gallery/pitfire.jpg" alt="Hands placing fresh bagels in a cast iron skillet over a camp stove"></div>
+        <div class="gallery-reel-item"><img src="images/gallery/creativecamp-4.jpg" alt="Creative camp activity"></div>
+        <div class="gallery-reel-item"><img src="images/gallery/creativecamp-9.jpg" alt="Creative camp activity"></div>
+        <div class="gallery-reel-item"><img src="images/gallery/creativecamp-2.jpg" alt="Creative camp activity"></div>
+        <div class="gallery-reel-item"><img src="images/gallery/creativecamp.jpg" alt="Creative camp activity"></div>
+        <div class="gallery-reel-item"><img src="images/gallery/creativecamp-7.jpg" alt="Creative camp activity"></div>
+        <div class="gallery-reel-item"><img src="images/gallery/creativecamp-3.jpg" alt="Creative camp activity"></div>
+        <div class="gallery-reel-item"><img src="images/gallery/creativecamp-1.jpg" alt="Creative camp activity"></div>
+      </div>
+    </div>
+    <div class="gallery-nav">
+      <button class="gallery-arrow gallery-prev" aria-label="Previous images">&#8592;</button>
+      <button class="gallery-arrow gallery-next" aria-label="Next images">&#8594;</button>
+    </div>
+  </section>
+
+  <!-- Follow on Instagram -->
+  <section class="follow-section">
+    <a href="https://www.instagram.com/eight.fires/" target="_blank" rel="noopener" class="follow-link">Follow on Instagram</a>
+  </section>
+
+  <!-- Sponsors Section -->
+  <section class="sponsors-section">
+    <div class="sponsors-inner">
+      <div class="sponsors-logos">
+        <img src="images/sponsors.png" alt="Supported by Art Association of Jackson Hole, Arts for All, Jackson Hole Public Art, Town of Jackson Wyoming, and Teton County Wyoming">
+      </div>
+      <p class="sponsors-text">Eight Fires Creative Camp is supported by a fiscal sponsorship from the Art Association of Jackson Hole and an Arts for All Grant from the Town of Jackson and Teton County, facilitated by Jackson Hole Public Art.</p>
+    </div>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
